@@ -1,4 +1,4 @@
-# Release Process {#releasing}
+# Release Process
 
 Autopush has a regular 2-3 week release to production depending on
 developer and QA availability. The developer creating a release should
