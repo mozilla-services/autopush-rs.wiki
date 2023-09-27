@@ -67,14 +67,12 @@ i.e. If a new minor version is being released after `1.21.0`, the
     **Note that the release branch does not include a \`\`{patch}\`\`
     component**.
 
-6.  Edit `autopush/Cargo.toml`, `autopush-common/Cargo.toml` and `autoendpoint/Cargo.toml` 
-    so that the version number reflects the
-    desired release version.
+6.  Edit `autopush/Cargo.toml` and set `[workspace.package]` to the desired release version.
 7.  Run `clog --setversion {version}`, verify changes were properly
     accounted for in `CHANGELOG.md`.
 8.  `git add autopush*/Cargo.toml` to add the changes
     to the new release commit.
-9.  `git commit -m "chore: tag {version}"` to commit the new version and
+9.  `git commit -am "chore: tag {version}"` to commit the new version and
     record of changes.
 10. `git tag -s -m "chore: tag {version}" {version}` to create a signed
     tag of the current HEAD commit for release.
