@@ -67,7 +67,7 @@ i.e. If a new minor version is being released after `1.21.0`, the
     **Note that the release branch does not include a \`\`{patch}\`\`
     component**.
 
-6.  Edit `autopush/Cargo.toml` and set `[workspace.package]` to the desired release version.
+6.  Edit `autopush/Cargo.toml` and set `[workspace.package]` to the desired release version. Don't forget to run `cargo build` to update `Cargo.lock`.
 7.  Run `clog --setversion {version}`, verify changes were properly
     accounted for in `CHANGELOG.md`.
 8.  `git add autopush*/Cargo.toml` to add the changes
