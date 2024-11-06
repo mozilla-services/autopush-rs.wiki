@@ -105,11 +105,3 @@ i.e. If a new minor version is being released after `1.21.0`, the
 At this point, QA will take-over, verify stage, and create a production
 deployment Bugzilla ticket. QA will also schedule production deployment
 for the release.
-
-## Releasing to Production:
-- [ ] View [argo page for Autopush](https://webservices.argocd.global.mozgcp.net/applications/argocd-webservices/autopush-dev-us-west1-autoconnectrs)
-- [ ] Click (📃 Diff) button and ensure that the diff is what is expected
-- [ ] Click (♻ Sync) button to begin promotion, the Defaults should be fine as is.
-- [ ] If desired, click on the "Progressing" link in the left hand bar to see individual deployment steps and machine loads. If you do not see expected nodes, you should CLEAR your filters, and then retry selecting what you wish.
-- [ ] Update [Sync Service Deployment Calendar](https://calendar.google.com/calendar/embed?src=c_a52afd01b8cd5210f099fce085f9384d736d12ec6feb25931afe41fdb4daed41%40group.calendar.google.com&ctz=America%2FLos_Angeles) indicating the time of deployment and linking to the specific [Github release](https://github.com/mozilla-services/autopush-rs/releases) page 
-- [ ] Done.
